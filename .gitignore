@@ -1,7 +1,12 @@
 node_modules/
 dist/
+**/dist/
 .env
 .env.local
+firebase-service-account.json
+*.tsbuildinfo
+modules/spacetimedb-module/spacetime.local.json
+modules/spacetimedb-module/spacetimedb/target/
 *.db
 *.sqlite
 .DS_Store

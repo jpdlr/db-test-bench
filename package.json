@@ -1,0 +1,23 @@
+{
+  "name": "db-test-bench",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel -r run dev",
+    "dev:web": "pnpm --filter @db-test-bench/web dev",
+    "dev:server": "pnpm --filter @db-test-bench/server dev",
+    "build": "pnpm -r run build",
+    "test": "pnpm -r run test",
+    "lint": "pnpm -r run lint"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "better-sqlite3",
+      "esbuild",
+      "protobufjs",
+      "@firebase/util"
+    ]
+  }
+}
